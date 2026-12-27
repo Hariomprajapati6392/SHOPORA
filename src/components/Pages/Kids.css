@@ -1,0 +1,56 @@
+
+/* Men's Page Header */
+.kids-page-header {
+    width: 100%;
+    max-width: 1280px;
+    margin: 5px auto 25px;
+    padding: 35px 30px;
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #E5E7EB;
+    position: relative;
+}
+
+/* Heading */
+.kids-page-title {
+    color: #1E3A5F;
+    font-size: clamp(24px, 3vw, 34px);
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+}
+
+/* Description */
+.kids-page-description {
+    color: #6B7280;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* Amber Bottom Line */
+.kids-page-header::after {
+    content: "";
+    position: absolute;
+    bottom: -1px;
+    left: 30px;
+    width: 65px;
+    height: 3px;
+    background-color: #F59E0B;
+    border-radius: 5px;
+}
+
+
+
+/* Responsive */
+@media (max-width: 600px) {
+    .kids-page-header {
+        padding: 25px 18px;
+    }
+
+    .kids-page-header::after {
+        left: 18px;
+    }
+
+    .kids-page-description {
+        font-size: 13px;
+    }
+}

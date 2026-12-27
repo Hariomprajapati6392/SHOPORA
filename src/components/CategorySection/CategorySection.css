@@ -1,0 +1,142 @@
+
+.category-section {
+    width: 100%;
+    max-width: 1280px;
+    margin: auto;
+    padding: 30px 25px;
+}
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+}
+.category-card {
+    height: 340px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.10);
+    transition: box-shadow 0.3s ease;
+}
+
+
+.category-card:hover {
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.20);
+}
+.category-link {
+    display: block;
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+}
+
+.category-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.5s ease;
+}
+
+.category-card:hover img{
+    transform: scale(1.06);
+}
+
+/* Image overlay */
+.category-content {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 18px 15px;
+    color: white;
+
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.85),
+        rgba(0, 0, 0, 0.35),
+        transparent
+    );
+}
+
+.category-content h3 {
+    font-size: 21px;
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+
+.category-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.category-info p {
+    font-size: 12px;
+    line-height: 1.5;
+    color: white;
+}
+
+.category-arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background-color: white;
+    color: #111827;
+    transition: 0.3s;
+}
+
+.category-card:hover .category-arrow {
+    background-color: #111827;
+    color: white;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .category-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 15px;
+    }
+    .category-card {
+        height: 280px;
+    }
+
+}
+
+/* Mobile */
+@media (max-width: 500px) {
+
+    .category-section {
+        padding: 20px 12px;
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .category-card {
+        height: 200px;
+    }
+
+    .category-content {
+        padding: 10px;
+    }
+
+    .category-content h3 {
+        font-size: 16px;
+    }
+
+    .category-info p {
+        font-size: 10px;
+    }
+
+    .category-arrow {
+        min-width: 27px;
+        height: 27px;
+    }
+}

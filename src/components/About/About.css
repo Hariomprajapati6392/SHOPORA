@@ -1,0 +1,474 @@
+
+.about-page {
+    margin-top: 30px;
+  width: 100%;
+  background-color: #f8fafc;
+  color: #1e293b;
+}
+
+/* Hero Section */
+
+.about-hero {
+    
+  min-height: 420px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background-color: #1E3A5F;
+  overflow: hidden;
+}
+
+.about-hero-content {
+  padding: 65px 8%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.about-subtitle,
+.section-label {
+  color: #F59E0B;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+.about-hero-content h1 {
+  color: white;
+  font-size: clamp(35px, 4vw, 52px);
+  margin-bottom: 12px;
+}
+
+.about-hero-content h1 span,
+.about-hero-content h3 {
+  color: #F59E0B;
+}
+
+.about-hero-content h3 {
+  font-size: 19px;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+.about-hero-content p {
+  color: #dbeafe;
+  font-size: 15px;
+  line-height: 1.9;
+  max-width: 480px;
+  margin-bottom: 25px;
+}
+
+.about-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 22px;
+  background-color: #F59E0B;
+  color: #111827;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.about-btn:hover {
+  background-color: white;
+  transform: translateY(-3px);
+}
+
+.about-hero-image {
+  min-height: 420px;
+}
+
+.about-hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+
+/* Our Story */
+
+.our-story {
+  max-width: 1200px;
+  margin: auto;
+  padding: 80px 30px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 55px;
+}
+
+.story-image {
+  height: 350px;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.story-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.5s;
+}
+
+.story-image:hover img {
+  transform: scale(1.05);
+}
+
+.story-content h2 {
+  color: #1E3A5F;
+  font-size: 34px;
+  line-height: 1.3;
+  margin-bottom: 20px;
+}
+
+.story-content h2 span {
+  color: #F59E0B;
+}
+
+.story-content p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 15px;
+}
+
+.story-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #1E3A5F;
+  font-weight: 700;
+  text-decoration: none;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.story-link:hover {
+  color: #F59E0B;
+  gap: 13px;
+}
+
+
+/* Mission and Vision */
+
+.mission-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 10px 30px 75px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.mission-card {
+  padding: 35px;
+  background-color: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.mission-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(30,58,95,0.10);
+}
+
+.mission-icon {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 18px;
+  background-color: #fff2d9;
+  color: #F59E0B;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+}
+
+.mission-icon svg {
+  width: 28px;
+  height: 28px;
+}
+
+.mission-card h2 {
+  color: #1E3A5F;
+  margin-bottom: 12px;
+  font-size: 22px;
+}
+
+.mission-card p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+
+/* Why Choose Shopora */
+
+.why-shopora {
+  background-color: #edf2f8;
+  padding: 75px 30px;
+}
+
+.why-heading {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 45px;
+}
+
+.why-heading h2 {
+  font-size: 32px;
+  color: #1E3A5F;
+  margin-bottom: 13px;
+}
+
+.why-heading h2 span {
+  color: #F59E0B;
+}
+
+.why-heading p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.features-grid {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 18px;
+}
+
+.feature-card {
+  padding: 28px 18px;
+  text-align: center;
+  background-color: white;
+  border-radius: 10px;
+  transition: 0.3s;
+  border: 1px solid #e2e8f0;
+}
+
+.feature-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 10px 25px rgba(30,58,95,0.10);
+}
+
+.feature-icon {
+  width: 55px;
+  height: 55px;
+  margin: 0 auto 18px;
+  border-radius: 10px;
+  background-color: #fff2d9;
+  color: #F59E0B;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.feature-icon svg {
+  width: 26px;
+  height: 26px;
+}
+
+.feature-card h3 {
+  color: #1E3A5F;
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.feature-card p {
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+
+/* Fashion Banner */
+
+.about-banner {
+  max-width: 1200px;
+  min-height: 350px;
+  margin: 75px auto;
+  padding: 50px;
+  border-radius: 12px;
+  background:
+    linear-gradient(90deg, rgba(17,35,58,0.96), rgba(17,35,58,0.35)),
+    url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1400")
+    center/cover no-repeat;
+  display: flex;
+  align-items: center;
+}
+
+.about-banner > div {
+  max-width: 550px;
+}
+
+.about-banner span {
+  color: #F59E0B;
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.about-banner h2 {
+  color: white;
+  font-size: 38px;
+  line-height: 1.3;
+  margin: 18px 0;
+}
+
+.about-banner h2 span {
+  color: #F59E0B;
+  font-size: inherit;
+}
+
+.about-banner p {
+  color: #e2e8f0;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+
+/* Bottom CTA */
+
+.about-cta {
+  text-align: center;
+  padding: 65px 20px;
+  background-color: white;
+}
+
+.about-cta h2 {
+  color: #1E3A5F;
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.about-cta p {
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 25px;
+  line-height: 1.7;
+}
+
+.cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #1E3A5F;
+  color: white;
+  padding: 13px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.cta-btn:hover {
+  background-color: #F59E0B;
+  color: #111827;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 950px) {
+
+  .about-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .about-hero-image {
+    height: 350px;
+    min-height: auto;
+  }
+
+  .our-story {
+    gap: 30px;
+  }
+
+  .features-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .about-banner {
+    margin: 50px 20px;
+  }
+
+}
+
+@media (max-width: 650px) {
+
+  .about-hero-content {
+    padding: 50px 25px;
+  }
+
+  .about-hero-image {
+    height: 260px;
+  }
+
+  .our-story {
+    grid-template-columns: 1fr;
+    padding: 55px 20px;
+  }
+
+  .story-image {
+    height: 260px;
+  }
+
+  .story-content h2 {
+    font-size: 28px;
+  }
+
+  .mission-section {
+    grid-template-columns: 1fr;
+    padding: 0 20px 55px;
+  }
+
+  .why-shopora {
+    padding: 55px 20px;
+  }
+
+  .why-heading h2 {
+    font-size: 27px;
+  }
+
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .feature-card {
+    padding: 22px 12px;
+  }
+
+  .feature-card h3 {
+    font-size: 14px;
+  }
+
+  .about-banner {
+    min-height: 320px;
+    padding: 30px 22px;
+    margin: 45px 15px;
+  }
+
+  .about-banner h2 {
+    font-size: 30px;
+  }
+
+}
+
+@media (max-width: 380px) {
+
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+
+}
