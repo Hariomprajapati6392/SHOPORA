@@ -73,10 +73,10 @@ const App = () => {
         element:<Register/>
       }
     ]
-  },{
+  }],{
      basename: "/SHOPORA"
   }
-])
+)
 
  useEffect(() => {
     if ('scrollRestoration' in window.history) {
