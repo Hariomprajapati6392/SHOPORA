@@ -1,6 +1,6 @@
 {
   "name": "my-react-app",
-  "homepage": "https://Hariomprajapati6392.github.io/SHOPORA",
+  "homepage": "https://hariomprajapati6392.github.io/SHOPORA",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -8,7 +8,9 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "lucide-react": "^1.96.0",
@@ -26,3 +28,6 @@
     "vite": "^8.4.5"
   }
 }
+
+
+

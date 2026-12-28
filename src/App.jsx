@@ -73,6 +73,8 @@ const App = () => {
         element:<Register/>
       }
     ]
+  },{
+     basename: "/SHOPORA"
   }
 ])
 
